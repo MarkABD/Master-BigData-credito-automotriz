@@ -5,8 +5,6 @@ Máster en Big Data.
 
 El proyecto estudia qué créditos automotrices, estando al corriente, pasan a un atraso de 1 a 30 días en el siguiente cierre mensual. Compara cuatro técnicas de ensamble —voting, bagging, stacking y boosting— y examina cuánto aporta conocer la historia de pagos.
 
-[Repositorio del proyecto](https://github.com/MarkABD/tfm-mora-temprana-credito-automotriz)
-
 ## Contenido de la carpeta
 
 | Archivo o carpeta | Contenido |
